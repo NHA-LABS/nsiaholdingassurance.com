@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Site en cours de construction</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bleu-nsia: #001E60;
+            --jaune-or: #D29F13;
+            --blanc: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Noto Sans', Arial, sans-serif;
+            height: 100vh;
+            background: linear-gradient(120deg, #001E60, #002f8f);
+            background-size: 200% 200%;
+            animation: bgMove 8s ease infinite;
+            color: var(--blanc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        @keyframes bgMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            max-width: 720px;
+            padding: 50px;
+            text-align: center;
+            animation: fadeUp 1.2s ease forwards;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--jaune-or);
+            color: var(--bleu-nsia);
+            font-family: 'Arial Narrow', Arial, sans-serif;
+            letter-spacing: 2px;
+            padding: 10px 20px;
+            border-radius: 40px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(210,159,19,0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(210,159,19,0); }
+            100% { box-shadow: 0 0 0 0 rgba(210,159,19,0); }
+        }
+
+        h1 {
+            font-size: 44px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .divider {
+            width: 90px;
+            height: 4px;
+            background: var(--jaune-or);
+            margin: 25px auto;
+            border-radius: 3px;
+            animation: grow 1.5s ease;
+        }
+
+        @keyframes grow {
+            from { width: 0; }
+            to { width: 90px; }
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+            opacity: 0.95;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .loader {
+            margin: 40px auto 0;
+            width: 60px;
+            height: 60px;
+            border: 5px solid rgba(255,255,255,0.2);
+            border-top-color: var(--jaune-or);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        footer {
+            margin-top: 35px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 32px; }
+            p { font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="badge">SITE EN CONSTRUCTION</div>
+
+        <h1>Quelque chose arrive…</h1>
+
+        <div class="divider"></div>
+
+        <p>
+            Nous préparons une nouvelle plateforme moderne et performante.<br>
+            Encore un peu de patience 
+        </p>
+
+        <div class="loader"></div>
+
+        <footer>
+            © 2026 — Tous droits réservés
+        </footer>
+    </div>
+
+</body>
+</html>
